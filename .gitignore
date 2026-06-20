@@ -1,0 +1,17 @@
+# Python compilation cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Large model data folder
+models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
